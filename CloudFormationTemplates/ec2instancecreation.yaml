@@ -1,0 +1,12 @@
+AWSTemplateFormatVersion: 2010-09-09
+Description: AWS CloudFormation Template to create an EC2 instance
+Resources:
+   myInstance:
+     Type: 'AWS::EC2::Instance'
+     Properties: 
+        ImageId: ami-0199ac7c9fbf9ed83
+        InstanceType: t3.micro
+        KeyName: awslogin06
+        SecurityGroupIds:
+          - sg-0ab3062531eba9984
+        SubnetId: subnet-0061e0005decbaa30
